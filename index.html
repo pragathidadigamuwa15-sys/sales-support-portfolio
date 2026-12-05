@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pragathi Dadigamuwa | Sales Support Portfolio</title>
+<meta name="description" content="Sales support work samples from Pragathi Dadigamuwa: pricing and product information, promotions, Excel sales reporting and margins, customer enquiries, orders, invoices, export sample admin and office administration.">
+<style>
+  :root{
+    --ink:#1c2a33; --navy:#203D4C; --muted:#5b6b75; --line:#e3e7ea;
+    --bg:#fbfaf7; --card:#ffffff; --accent:#d9822b; --accent-soft:#fbeedd; --ok:#2f7d5b;
+    --pen:#1d4fa0; --bad:#b3261e;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+       color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px}
+  a{color:var(--navy)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  header.hero{background:var(--navy);color:#fff;padding:56px 0 44px}
+  .hero .eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:#f3c58f;font-weight:600;margin:0 0 10px}
+  .hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:normal;font-size:44px;line-height:1.15;margin:0 0 14px}
+  .hero p.lead{max-width:740px;font-size:18px;color:#dce6eb;margin:0 0 22px}
+  .links{display:flex;flex-wrap:wrap;gap:10px}
+  .links a{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:7px 16px;font-size:14px}
+  .links a:hover{background:rgba(255,255,255,.12)}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+  .stat{border-top:2px solid var(--accent);padding-top:10px}
+  .stat b{display:block;font-family:Georgia,serif;font-size:30px;font-weight:normal}
+  .stat span{font-size:14px;color:#c9d6dd}
+
+  nav.toc{position:sticky;top:0;z-index:5;background:rgba(251,250,247,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+  nav.toc .wrap{display:flex;gap:22px;overflow-x:auto;padding-top:12px;padding-bottom:12px;font-size:14px;white-space:nowrap}
+  nav.toc a{text-decoration:none;color:var(--muted);font-weight:600}
+  nav.toc a:hover{color:var(--navy)}
+
+  section{padding:56px 0 8px}
+  h2{font-family:Georgia,"Times New Roman",serif;font-weight:normal;font-size:31px;color:var(--navy);margin:0 0 6px}
+  .kicker{color:var(--accent);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin:0 0 6px}
+  .intro{max-width:760px;color:#34444e;font-size:17px;margin:0 0 26px}
+
+  .about{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:16px 20px;margin:40px 0 0;font-size:15px;color:#34444e}
+  .about b{color:var(--ink)}
+
+  table.map{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:15px}
+  .map th{background:#eef2f4;text-align:left;padding:12px 16px;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+  .map td{padding:13px 16px;border-top:1px solid var(--line);vertical-align:top}
+  .map td:first-child{font-weight:600;width:32%}
+  .map td:last-child{width:110px;text-align:right}
+  .map a.go{font-size:13px;font-weight:600;text-decoration:none;white-space:nowrap}
+
+  .steps{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0;list-style:none;counter-reset:s}
+  .steps li{background:var(--accent-soft);color:#7a4510;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
+  .steps li::before{content:counter(s) ". ";counter-increment:s}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+  .grid.two{grid-template-columns:repeat(auto-fill,minmax(420px,1fr))}
+  figure.card{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 2px rgba(20,40,50,.04)}
+  figcaption{padding:14px 16px 16px;font-size:14.5px;color:#3b4a53}
+  figcaption strong{display:block;color:var(--ink);font-size:15.5px;margin-bottom:4px}
+  .tag{display:inline-block;margin-top:8px;font-size:12px;color:var(--muted);background:#f1f3f4;border-radius:6px;padding:2px 8px}
+
+  /* ---------- recreated document mock-ups ---------- */
+  .mock{all:unset;box-sizing:border-box;display:flex;flex-direction:column;justify-content:flex-start;cursor:zoom-in;height:370px;padding-bottom:40px!important;overflow:hidden;position:relative;background:#e9edf0;padding:16px}
+  .mock::after{content:"";position:absolute;left:0;right:0;bottom:0;height:54px;background:linear-gradient(rgba(233,237,240,0),#e9edf0 85%);pointer-events:none}
+  .mock:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+  .mock .ill{position:absolute;bottom:10px;left:12px;z-index:3;background:rgba(32,61,76,.92);color:#fff;font-size:10px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px}
+  .mock .zoom{position:absolute;bottom:10px;right:12px;z-index:3;font-size:11.5px;font-weight:600;color:var(--navy)}
+  .sheet{background:#fff;border-radius:6px;box-shadow:0 1px 4px rgba(20,40,50,.14);font-size:12px;line-height:1.45;color:#222;overflow:hidden}
+  .sheet p{margin:0 0 7px}
+  .paper{background:#fffef9;font-family:"Courier New",Courier,monospace}
+  .pad{padding:10px 12px}
+  .muted{color:#6b7680}
+  .small{font-size:10.5px}
+
+  .mail-h{padding:8px 12px;border-bottom:1px solid #e6e8ea;background:#f7f8f9;font-size:11.5px}
+  .mail-h div{display:flex;gap:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .mail-h span{color:#7a858d;width:46px;flex:none}
+  .mail-s{font-weight:700;font-size:13px;padding:9px 12px 0;color:#111}
+  .mail-b{padding:7px 12px 10px}
+  .attach{display:inline-flex;align-items:center;gap:6px;border:1px solid #dfe3e6;border-radius:6px;padding:3px 8px;font-size:11px;margin-top:2px;background:#fafbfc}
+  .attach i{font-style:normal;background:#c8392f;color:#fff;font-size:9px;font-weight:700;border-radius:3px;padding:1px 4px}
+  .quote{border-left:2px solid #cfd6db;padding-left:8px;color:#5f6a72;margin-top:8px}
+
+  .t{width:100%;border-collapse:collapse;font-size:11.5px}
+  .t th{background:#f1f3f5;text-align:left;padding:4px 6px;font-weight:600;color:#333;white-space:nowrap}
+  .t td{padding:4px 6px;border-top:1px solid #eceff1;vertical-align:top}
+  .t td.n,.t th.n{text-align:right;font-variant-numeric:tabular-nums}
+  .t tr.hl td{background:#fff3df}
+  .t tr.flag td{background:#fdeceb}
+  .paper .t th{background:#f3f1e8}
+  .bad{color:var(--bad);font-weight:700}
+  .good{color:var(--ok);font-weight:700}
+  .tick{color:var(--pen);font-family:"Segoe Print","Bradley Hand","Comic Sans MS",cursive;font-weight:700;font-size:13px}
+  .sig{font-family:"Segoe Script","Bradley Hand","Brush Script MT","Snell Roundhand",cursive;color:var(--pen);font-size:17px}
+  .pen{font-family:"Segoe Print","Bradley Hand","Comic Sans MS",cursive;color:var(--pen)}
+  .stamp{display:inline-block;border:2px solid #c0392b;color:#c0392b;font-weight:800;letter-spacing:.12em;font-size:12px;padding:1px 8px;border-radius:4px;transform:rotate(-6deg);font-family:"Segoe UI",Arial,sans-serif}
+
+  .pill{display:inline-block;padding:1px 7px;border-radius:999px;font-size:10.5px;font-weight:600;white-space:nowrap}
+  .p-ok{background:#e3f1ea;color:#2f7d5b} .p-warn{background:#fdf0d9;color:#9a5a12}
+  .p-info{background:#e5eef8;color:#2a5a8f} .p-bad{background:#fbe4e2;color:#b3261e} .p-grey{background:#eef0f2;color:#5b6b75}
+
+  .app-bar{background:#2b3a44;color:#fff;padding:6px 10px;font-weight:600;font-size:12px;display:flex;justify-content:space-between;gap:10px}
+  .app-bar em{font-style:normal;font-weight:400;color:#b8c7cf}
+  .app-sub{display:flex;gap:8px;flex-wrap:wrap;padding:7px 10px;border-bottom:1px solid #eceff1;font-size:11px;color:#55616a;background:#fafbfc}
+  .field{display:flex;align-items:center;gap:8px;margin:0 0 6px}
+  .field span{width:84px;color:#55616a;flex:none}
+  .field b{font-weight:500;border:1px solid #d5dbe0;border-radius:4px;padding:2px 7px;flex:1;background:#fff}
+  .btn{display:inline-block;background:#2b6cb0;color:#fff;border-radius:4px;padding:3px 12px;font-weight:600;font-size:11px}
+
+  .annot{background:#fff6b8;border:1px solid #ecd76a;box-shadow:0 1px 2px rgba(0,0,0,.08);padding:6px 9px;font-size:11.5px;color:#4a4100;margin:8px 0 0;border-radius:3px;transform:rotate(-.6deg)}
+  .annot b{color:#3a3300}
+
+  .xl{font-family:Calibri,"Segoe UI",Arial,sans-serif}
+  .xl .t th{background:#217346;color:#fff}
+  .xl .t td,.xl .t th{border:1px solid #d4d9dd}
+
+  .post-h{display:flex;align-items:center;gap:8px;padding:9px 12px 4px}
+  .avatar{width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:12px;flex:none}
+  .post-react{display:flex;justify-content:space-between;padding:6px 12px 9px;font-size:11px;color:#6b7680;border-top:1px solid #eceff1}
+  .illus{display:block;width:100%;height:auto;background:#f4efe6}
+
+  .note{border-left:3px solid var(--accent);background:var(--card);padding:14px 18px;border-radius:0 8px 8px 0;font-size:15px;color:#3b4a53;max-width:820px;margin:22px 0 0}
+
+  .flow{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;margin-bottom:24px;overflow-x:auto}
+  .flow svg{display:block;min-width:860px;width:100%;height:auto}
+  .facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin-bottom:24px}
+  .fact{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:15px}
+  .fact b{display:block;font-family:Georgia,serif;font-weight:normal;font-size:26px;color:var(--navy)}
+
+  .skillgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+  .skill{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+  .skill h3{margin:0 0 4px;font-size:17px;color:var(--navy)}
+  .skill p{margin:0 0 12px;font-size:14.5px;color:#3b4a53}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .chips span{font-size:12.5px;background:#eef2f4;border-radius:999px;padding:3px 10px;color:#34444e}
+  .chips span.hot{background:var(--accent-soft);color:#7a4510;font-weight:600}
+  .fbar{display:flex;gap:6px;align-items:center;border-bottom:1px solid #d4d9dd;padding:4px 8px;font-family:Consolas,"Courier New",monospace;font-size:11px;background:#fff}
+  .fbar i{font-style:italic;color:#666;font-family:Calibri,Arial,sans-serif}
+  .ba{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .ba > div{background:#fff;border-radius:6px;padding:8px 10px;font-size:11.5px}
+  .ba h4{margin:0 0 5px;font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+  .ba ul{margin:0;padding-left:16px}
+  .cta{display:block;margin-top:8px;font-weight:600;font-size:14px}
+
+  footer{margin-top:64px;padding:34px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+
+  #lightbox{position:fixed;inset:0;background:rgba(12,20,26,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:24px}
+  #lightbox.open{display:flex}
+  #lightbox .lb-body{background:#e9edf0;border-radius:8px;padding:20px;width:100%;max-width:780px;max-height:84vh;overflow:auto}
+  #lightbox .lb-body .ill,#lightbox .lb-body .zoom{display:none}
+  #lightbox .sheet{font-size:14px}
+  #lightbox .t{font-size:13.5px}
+  #lightbox .mail-h,#lightbox .app-sub,#lightbox .annot{font-size:13px}
+  #lightbox .mail-s{font-size:15px}
+  #lightbox p.cap{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#dce6eb;font-size:14px;margin:0;padding:0 20px}
+  #lightbox .close{position:absolute;top:10px;right:18px;color:#fff;font-size:32px;background:none;border:0;cursor:pointer;line-height:1}
+
+  @media (max-width:720px){
+    .hero h1{font-size:34px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .grid.two{grid-template-columns:1fr}
+    .map td:first-child{width:auto}
+    .map td:last-child{display:none}
+  }
+  @media print{nav.toc,#lightbox{display:none!important} header.hero{background:#fff;color:#000} .mock{height:auto} .mock::after{display:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Sales Support Portfolio</p>
+    <h1>Pragathi Dadigamuwa</h1>
+    <p class="lead">Examples of the work behind sales support: pricing and promotions, sales reports and margins in Excel, customer enquiries, orders, invoices and supplier coordination. The tasks are real, from my roles at Big Barrel (New Zealand), Brandix (Sri Lanka) and an HVAC consultancy. The documents are recreated mock-ups with made-up names and figures.</p>
+    <div class="links">
+      <a href="mailto:pragathidadigamuwa15@gmail.com">pragathidadigamuwa15@gmail.com</a>
+      <a href="https://www.linkedin.com/in/pragathi-dadigamuwa" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://docs.google.com/spreadsheets/d/1tJ3_dw3Kaor0We-g9Akxq18MD5hFPY9l/edit?usp=sharing" target="_blank" rel="noopener">My Excel forecast model</a>
+      <a href="https://badger.learning.sap.com/verify/xolec-sebyk-tohid-kados-sekih" target="_blank" rel="noopener">SAP S/4HANA course badge</a>
+      <a href="https://pragathidadigamuwa15-sys.github.io/buyer-portfolio/" target="_blank" rel="noopener">Procurement work samples</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>1,000+</b><span>online orders tracked to dispatch</span></div>
+      <div class="stat"><b>20+</b><span>customer contacts handled a shift</span></div>
+      <div class="stat"><b>50+</b><span>purchase orders approved a week</span></div>
+      <div class="stat"><b>5+ yrs</b><span>admin, retail and supplier coordination</span></div>
+    </div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <a href="#match">Role match</a>
+    <a href="#skills">Skills</a>
+    <a href="#excel">Excel &amp; reporting</a>
+    <a href="#pricing">Pricing &amp; product info</a>
+    <a href="#displays">Promotions</a>
+    <a href="#customers">Customer service</a>
+    <a href="#orders">Orders &amp; couriers</a>
+    <a href="#invoices">Invoices</a>
+    <a href="#stock">Stock</a>
+    <a href="#routine">Daily routine</a>
+    <a href="#brandix">Brandix</a>
+    <a href="#admin">Office admin</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<div class="about">
+  <div><b>About these examples.</b> Every example below shows a task I really did, recreated so I can share it without exposing company or customer information. Supplier names, products, order numbers, prices and people are made up. No real documents or photos are used. Click any example to see it larger.</div>
+</div>
+
+<section id="match">
+  <p class="kicker">At a glance</p>
+  <h2>What a sales support role needs, and where I've done it</h2>
+  <p class="intro">Each line links to an example further down the page.</p>
+  <table class="map">
+    <thead><tr><th>Day-to-day task</th><th>Where I've done it</th><th></th></tr></thead>
+    <tbody>
+      <tr><td>Customer pricing and product information</td><td>Kept product and price lists up to date in Excel, filled in supplier new-line forms, and checked that shelf, till and online prices matched.</td><td><a class="go" href="#pricing">See pricing →</a></td></tr>
+      <tr><td>Sales reports, data analysis and margins</td><td>Compared weekly sales against last week and last year in pivot tables. Built costing sheets against target price and margin at Brandix.</td><td><a class="go" href="#excel">See reports →</a></td></tr>
+      <tr><td>Promotions</td><td>Updated promo tickets, set up and checked promo prices in POS and the online store, and sent promo details to supplier reps and head office.</td><td><a class="go" href="#displays">See promotions →</a></td></tr>
+      <tr><td>Customer portals and internal systems</td><td>Updated style data and submitted artwork on brand customer portals. Used PLM, POS and nopCommerce every day.</td><td><a class="go" href="#brandix">See portals →</a></td></tr>
+      <tr><td>Customer relationships and enquiries</td><td>Handled 20+ customer contacts a shift by phone, email and in store, including refunds, lost orders and trade customers.</td><td><a class="go" href="#customers">See enquiries →</a></td></tr>
+      <tr><td>Export administration</td><td>Filled in air waybills for 5–10 DHL sample shipments a season and followed up bulk shipment ETDs.</td><td><a class="go" href="#export">See export admin →</a></td></tr>
+      <tr><td>Orders, deliveries and invoices</td><td>Followed 1,000+ online orders to delivery and checked supplier invoices line by line against what arrived.</td><td><a class="go" href="#orders">See orders →</a></td></tr>
+      <tr><td>Improving processes</td><td>Changed how the store checked deliveries and counted stock. Stock differences got smaller over the following stocktakes.</td><td><a class="go" href="#improve">See the change →</a></td></tr>
+      <tr><td>Office administration</td><td>Quotes, invoices, invoice-to-PO matching, petty cash and month-end tasks at an HVAC consultancy.</td><td><a class="go" href="#admin">See admin →</a></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ===================== SKILLS ===================== -->
+<section id="skills">
+  <p class="kicker">Skills</p>
+  <h2>What I bring to a sales support desk</h2>
+  <p class="intro">Every skill here is one I've used at work, or practised hands-on in my own projects. Highlighted chips are the ones I use most.</p>
+  <div class="skillgrid">
+    <div class="skill"><h3>Advanced Excel</h3><p>I use these formulas and tools on real data, not just in tutorials.</p>
+      <div class="chips"><span class="hot">Pivot tables</span><span class="hot">XLOOKUP</span><span>INDEX-MATCH</span><span class="hot">SUMIFS / COUNTIFS</span><span>Power Query</span><span>Conditional formatting</span><span>Charts</span><span>What-if scenarios</span></div></div>
+    <div class="skill"><h3>Sales &amp; pricing support</h3><p>Getting prices, costs and promotions right before they reach a customer.</p>
+      <div class="chips"><span class="hot">Price &amp; product lists</span><span class="hot">Margin / GP%</span><span>Costing vs target price</span><span class="hot">Promo price set-up &amp; checks</span><span>Supplier new-line forms</span><span>Quote comparison</span><span>Sales vs LW / LY</span></div></div>
+    <div class="skill"><h3>Customer service</h3><p>Calm on the phone, including the difficult calls.</p>
+      <div class="chips"><span class="hot">Phone &amp; email enquiries</span><span>Refunds &amp; exchanges</span><span class="hot">Courier tracing &amp; re-sends</span><span>Click-and-collect</span><span>Loyalty sign-ups</span><span>Trade &amp; bulk orders</span><span>Escalation</span></div></div>
+    <div class="skill"><h3>Systems</h3><p>Quick to learn new systems. I helped colleagues move from Elixir to a new PLM.</p>
+      <div class="chips"><span class="hot">POS</span><span class="hot">nopCommerce</span><span>PLM (style codes, BOMs)</span><span class="hot">Brand customer portals</span><span>Power BI (hands-on)</span><span>Outlook &amp; Teams</span><span>SharePoint / OneDrive</span><span>Word &amp; PowerPoint</span></div></div>
+    <div class="skill"><h3>Orders, stock &amp; export admin</h3><p>Following things through until they're finished.</p>
+      <div class="chips"><span class="hot">Online order tracking</span><span>Invoice vs delivery checks</span><span>Supplier credits</span><span>Stocktakes</span><span>Reorder min / max</span><span class="hot">PO approvals</span><span class="hot">Air waybills</span><span>Shipment ETD follow-up</span></div></div>
+    <div class="skill"><h3>Office administration</h3><p>The behind-the-scenes work that keeps a team running.</p>
+      <div class="chips"><span>Quotes &amp; invoices</span><span class="hot">Invoice-to-PO matching</span><span>Petty cash &amp; expense claims</span><span>Month-end tasks</span><span>Cash-flow records</span><span>Meeting notes &amp; follow-up trackers</span><span>Front desk</span></div></div>
+    <div class="skill"><h3>Learning &amp; ways of working</h3><p>Curious, and I take ownership of problems.</p>
+      <div class="chips"><span class="hot">SAP S/4HANA Sourcing &amp; Procurement (course badge)</span><span>Lean / 5S</span><span>Root-cause problem solving</span><span>Training new staff</span><span>English &amp; Sinhala</span><span>Typing 45 WPM</span></div></div>
+  </div>
+</section>
+
+<!-- ===================== EXCEL ===================== -->
+<section id="excel">
+  <p class="kicker">Excel &amp; reporting</p>
+  <h2>Turning sales data into decisions</h2>
+  <p class="intro">At Big Barrel I compared weekly sales against last week and last year, flagged slow and overstocked lines, and set reorder quantities. In my own time I built a weekly sales and stock forecast model to push my Excel skills further.</p>
+  <div class="grid two">
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: weekly sales pivot report"><span class="ill">Illustrative</span>
+        <div class="sheet xl">
+          <div class="app-bar" style="background:#217346"><span>Weekly_sales_RTD.xlsx · PivotTable</span><em>Week 23</em></div>
+          <table class="t">
+            <tr><th>Product</th><th class="n">This wk</th><th class="n">Last wk</th><th class="n">Same wk LY</th><th class="n">vs LY</th><th>Flag</th></tr>
+            <tr><td>Bourbon &amp; Cola 10pk</td><td class="n">31</td><td class="n">27</td><td class="n">25</td><td class="n good">+24%</td><td><span class="pill p-ok">Fast</span></td></tr>
+            <tr><td>Vodka Lime Soda 4pk</td><td class="n">22</td><td class="n">24</td><td class="n">21</td><td class="n">+5%</td><td></td></tr>
+            <tr><td>Gin &amp; Tonic 10pk</td><td class="n">14</td><td class="n">12</td><td class="n">16</td><td class="n bad">−13%</td><td></td></tr>
+            <tr class="flag"><td>Whisky Dry 10pk</td><td class="n">1</td><td class="n">2</td><td class="n">6</td><td class="n bad">−83%</td><td><span class="pill p-bad">Slow · 11 on hand</span></td></tr>
+            <tr><td><b>Total RTD</b></td><td class="n"><b>68</b></td><td class="n"><b>65</b></td><td class="n"><b>68</b></td><td class="n"><b>0%</b></td><td></td></tr>
+          </table>
+        </div>
+        <div class="annot"><b>My action:</b> cut the reorder qty on Whisky Dry from 6 to 2 and moved it off the eye-level shelf. Raised Bourbon &amp; Cola with the rep before the next order.</div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Weekly sales vs last week and last year</strong>A pivot table shows fast and slow lines straight away. The slow line got a lower reorder quantity so stock wasn't tied up on the shelf.<span class="tag">Recreated spreadsheet · made-up sales</span></figcaption>
+    </figure>
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: weekly sales and stock forecast model"><span class="ill">My own project</span>
+        <div class="sheet xl">
+          <div class="app-bar" style="background:#217346"><span>Sales_Stock_Forecast_OTB.xlsx</span><em>Built by me, 2026</em></div>
+          <div class="fbar"><i>fx</i> =SUMIFS(Sales[Units],Sales[Week],[@Week],Sales[Category],$B$2)</div>
+          <table class="t">
+            <tr><th>Week</th><th class="n">Fcst sales</th><th class="n">Open stock</th><th class="n">Receipts</th><th class="n">Close stock</th><th class="n">OTB</th></tr>
+            <tr><td>Wk 1</td><td class="n">420</td><td class="n">1,250</td><td class="n">0</td><td class="n">830</td><td class="n">0</td></tr>
+            <tr><td>Wk 2</td><td class="n">460</td><td class="n">830</td><td class="n">300</td><td class="n">670</td><td class="n">0</td></tr>
+            <tr class="hl"><td>Wk 3</td><td class="n">510</td><td class="n">670</td><td class="n">0</td><td class="n">160</td><td class="n good">350</td></tr>
+            <tr><td>Wk 4</td><td class="n">480</td><td class="n">160</td><td class="n">350</td><td class="n">30</td><td class="n good">450</td></tr>
+          </table>
+          <div class="pad small"><b>Scenario:</b> <span class="pill p-info">Base</span> <span class="pill p-grey">+10% promo week</span> <span class="pill p-grey">−10% slow month</span></div>
+        </div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Weekly sales &amp; stock forecast with open-to-buy</strong>I built this model myself to practise forecasting in Excel. It uses SUMIFS, XLOOKUP, what-if scenarios and charts to show how much stock to buy each week.<a class="cta" href="https://docs.google.com/spreadsheets/d/1tJ3_dw3Kaor0We-g9Akxq18MD5hFPY9l/edit?usp=sharing" target="_blank" rel="noopener">Open the real model →</a><span class="tag">Self-initiated project · preview above is simplified</span></figcaption>
+    </figure>
+
+    <figure class="card" id="improve">
+      <button class="mock" aria-label="Enlarge: stock process before and after"><span class="ill">Illustrative</span>
+        <div class="sheet pad">
+          <b>Stock accuracy: what I changed at Big Barrel</b>
+          <div class="ba" style="margin-top:8px">
+            <div style="background:#fdeceb"><h4 class="bad">The problem</h4><ul><li>Stock in the system didn't match what was on the shelf</li><li>Differences showed up at each stocktake</li></ul></div>
+            <div style="background:#e3f1ea"><h4 class="good">What I changed</h4><ul><li>Delivery invoices checked line by line</li><li>Stockroom reorganised</li><li>Counts done section by section</li><li>System updated the same day</li></ul></div>
+          </div>
+          <div class="annot"><b>Result:</b> stock differences got smaller over the following stocktakes.</div>
+        </div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Making a process work better</strong>I noticed stock differences kept coming back after each stocktake, so I changed how we checked deliveries and counted stock.<span class="tag">Summary of a real change · no figures shown</span></figcaption>
+    </figure>
+
+  </div>
+</section>
+
+<!-- ===================== PRICING ===================== -->
+<section id="pricing">
+  <p class="kicker">Pricing &amp; product information</p>
+  <h2>Getting the price, the cost and the product data right</h2>
+  <p class="intro">Good pricing starts with knowing the cost. At Brandix I built costing sheets against the customer's target price and margin, and compared quotes from 2–3 label suppliers. Most revised quotes came in at or under target. I've kept product and price lists up to date in Excel and filled in supplier new-line forms. At Big Barrel I worked with supplier price lists showing cost, recommended retail price and GP% at different order sizes.</p>
+  <div class="grid two">
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: costing sheet against target price"><span class="ill">Illustrative</span>
+        <div class="sheet xl">
+          <div class="app-bar" style="background:#217346"><span>Costing_BX-24117.xlsx</span><em>Brandix (recreated)</em></div>
+          <div class="pad" style="padding-bottom:4px"><b>Style BX-24117 Bralette</b> · Customer target price <b>US$6.40</b> · Target margin <b>12%</b></div>
+          <table class="t">
+            <tr><th>Cost element</th><th class="n">US$ / pc</th></tr>
+            <tr><td>Fabric &amp; lace</td><td class="n">2.85</td></tr>
+            <tr><td>Trims (hooks, elastics, labels)</td><td class="n">0.92</td></tr>
+            <tr><td>Packaging (hang tag, polybag)</td><td class="n">0.18</td></tr>
+            <tr><td>Cut, make &amp; overheads</td><td class="n">1.62</td></tr>
+            <tr><td><b>Total cost</b></td><td class="n"><b>5.57</b></td></tr>
+            <tr class="hl"><td><b>Margin at target price</b></td><td class="n good"><b>13.0%</b></td></tr>
+          </table>
+          <div class="fbar"><i>fx</i> =(TargetPrice-TotalCost)/TargetPrice</div>
+        </div>
+        <div class="annot"><b>Check:</b> margin above the 12% target, so the costing went to the merchant for sign-off.</div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Costing against target price and margin</strong>I built and checked a costing sheet for every style. Each one showed whether the cost left enough margin at the customer's target price.<span class="tag">Recreated spreadsheet · made-up costs</span></figcaption>
+    </figure>
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: product and price master list"><span class="ill">Illustrative</span>
+        <div class="sheet xl">
+          <div class="app-bar" style="background:#217346"><span>Product_Price_Master.xlsx</span><em>Updated weekly</em></div>
+          <div class="fbar"><i>fx</i> =XLOOKUP([@Code],SupplierList[Code],SupplierList[Cost],"CHECK")</div>
+          <table class="t">
+            <tr><th>Code</th><th>Product</th><th class="n">Cost</th><th class="n">RRP</th><th class="n">GP%</th><th>Note</th></tr>
+            <tr><td>RT1042</td><td>RTD 7% 10pk</td><td class="n">19.20</td><td class="n">27.99</td><td class="n">21.1%</td><td></td></tr>
+            <tr class="hl"><td>SP0715</td><td>Spiced Rum 700ml</td><td class="n">33.10</td><td class="n">47.99</td><td class="n">20.7%</td><td><span class="pill p-warn">New cost 1 Jul</span></td></tr>
+            <tr><td>SP0981</td><td>Dry Gin 1L</td><td class="n">44.10</td><td class="n">62.99</td><td class="n">19.5%</td><td></td></tr>
+            <tr class="flag"><td>RT2290</td><td>Lime Seltzer 10pk</td><td class="n bad">CHECK</td><td class="n">26.99</td><td class="n">–</td><td><span class="pill p-bad">Not on supplier list</span></td></tr>
+          </table>
+          <div class="pad small muted">Cost ex GST · RRP inc GST · GP% = (RRP ÷ 1.15 − Cost) ÷ (RRP ÷ 1.15)</div>
+        </div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Product and price master list</strong>One list for codes, costs and sell prices. XLOOKUP pulls in each supplier cost and flags any code that doesn't match, so a wrong price gets fixed before it reaches a customer.<span class="tag">Recreated spreadsheet · made-up products and prices</span></figcaption>
+    </figure>
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: supplier new-line form"><span class="ill">Illustrative</span>
+        <div class="sheet pad">
+          <b>NEW PRODUCT / LISTING FORM</b> <span class="small muted">Fictional supplier: Northgate</span>
+          <div style="margin-top:8px">
+            <div class="field"><span>Product</span><b>Lime Seltzer 5% 10 × 330ml</b></div>
+            <div class="field"><span>Barcode</span><b>9 400000 123457</b></div>
+            <div class="field"><span>Category</span><b>RTD · Seltzer</b></div>
+            <div class="field"><span>Case qty</span><b>2 × 10pk</b></div>
+            <div class="field"><span>Cost ex GST</span><b>$18.60</b></div>
+            <div class="field"><span>RRP</span><b>$26.99</b></div>
+            <div class="field"><span>Launch</span><b>Mon 8 June 2026</b></div>
+          </div>
+          <div class="small">Completed by: <span class="sig">P. Dadigamuwa</span> · checked against rep's sell sheet <span class="tick">✓</span></div>
+        </div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>New-line forms</strong>Before a new product could be sold, its details had to be set up correctly: barcode, pack size, cost and price. I filled these in from the supplier's information and checked them.<span class="tag">Recreated form · made-up product and barcode</span></figcaption>
+    </figure>
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: supplier volume price list"><span class="ill">Illustrative</span>
+        <div class="sheet">
+          <div class="app-bar"><span>Supplier price list · June deals</span><em>Northgate (example)</em></div>
+          <table class="t">
+            <tr><th>Product</th><th class="n">RRP</th><th class="n">2–4 cs</th><th class="n">5 cs</th><th class="n">10 cs</th><th class="n">36 cs</th></tr>
+            <tr><td>RTD 7% 10pk</td><td class="n">$27.99</td><td class="n">$19.20<br><span class="muted small">21.1%</span></td><td class="n">$18.70<br><span class="muted small">23.2%</span></td><td class="n">$18.10<br><span class="muted small">25.6%</span></td><td class="n">$17.40<br><span class="good small">28.5%</span></td></tr>
+            <tr><td>Bourbon 700ml</td><td class="n">$54.99</td><td class="n">$38.50<br><span class="muted small">19.5%</span></td><td class="n">$37.60<br><span class="muted small">21.4%</span></td><td class="n">$36.90<br><span class="muted small">22.8%</span></td><td class="n">$35.80<br><span class="good small">25.1%</span></td></tr>
+            <tr><td>Gin 1L</td><td class="n">$62.99</td><td class="n">$44.10<br><span class="muted small">19.5%</span></td><td class="n">$43.20<br><span class="muted small">21.1%</span></td><td class="n">$42.30<br><span class="muted small">22.8%</span></td><td class="n">$41.00<br><span class="good small">25.1%</span></td></tr>
+          </table>
+          <div class="pad small muted">Cost per unit ex GST · GP% shown under each cost · Free freight on 10+ cases</div>
+        </div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Supplier volume pricing</strong>Cost and GP% change at 2–4, 5, 10 and 36 cases. Reading this shows when a bigger order earns a better margin or free freight, and when it would just tie up stock.<span class="tag">Recreated price list · made-up prices</span></figcaption>
+    </figure>
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: label quote comparison"><span class="ill">Illustrative</span>
+        <div class="sheet xl">
+          <div class="app-bar" style="background:#217346"><span>Label_quotes_SS24.xlsx</span><em>Brandix (recreated)</em></div>
+          <div class="pad" style="padding-bottom:4px"><b>Woven care label, 30×60 mm</b> · Target cost <b>US$42.00 / 1,000 pcs</b></div>
+          <table class="t">
+            <tr><th>Supplier</th><th class="n">1st quote</th><th>vs target</th><th class="n">Revised</th><th>Result</th></tr>
+            <tr class="flag"><td>Supplier A</td><td class="n">46.50</td><td class="bad">+10.7%</td><td class="n">41.80</td><td><span class="pill p-ok">Under target</span></td></tr>
+            <tr><td>Supplier B</td><td class="n">43.80</td><td class="bad">+4.3%</td><td class="n">42.00</td><td><span class="pill p-ok">At target</span></td></tr>
+            <tr><td>Supplier C</td><td class="n">44.20</td><td class="bad">+5.2%</td><td class="n">43.10</td><td><span class="pill p-warn">Above</span></td></tr>
+          </table>
+          <div class="pad small"><b>MOQ:</b> A 5,000 · B 3,000 · C 10,000 &nbsp; <b>Lead time:</b> A 10d · B 12d · C 9d</div>
+        </div>
+        <div class="annot"><b>Recommendation:</b> Supplier A, under target with a workable MOQ and lead time. Sent to merchant for sign-off.</div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Comparing quotes against target cost</strong>I compared label quotes side by side, flagged anything above target, and went back to suppliers on price, MOQ and lead time before recommending one.<span class="tag">Recreated spreadsheet · made-up suppliers and prices</span></figcaption>
+    </figure>
+
+  </div>
+</section>
+
+<!-- ===================== DISPLAYS ===================== -->
+<section id="displays">
+  <p class="kicker">Big Barrel · Promotions</p>
+  <h2>Promotions that are priced right and set up on time</h2>
+  <p class="intro">I worked with representatives from Lion, Suntory Oceania, Hancock, Asahi and Mission to plan stock for promotions, support new product launches and build displays. At each promotion cycle I updated price tickets, set up and checked promo prices in POS and the online store, and sent promo details to supplier reps and head office. I shared finished displays on the company's internal Viva Engage channel, where each post was seen by 60+ colleagues across the group.</p>
+  <div class="grid two">
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: internal channel post of a promotional display"><span class="ill">Illustrative</span>
+        <div class="sheet">
+          <div class="post-h"><div class="avatar">PD</div><div><b>Pragathi D.</b> <span class="muted small">posted in In-store Promotions</span><br><span class="muted small">2 June 2026</span></div></div>
+          <div class="pad" style="padding-top:4px">June RTD stack is up at Taradale! Built with the supplier rep this morning. The deal runs to 30 June.</div>
+          <svg class="illus" viewBox="0 0 320 150" role="img" aria-label="Drawing of a stacked carton display with a deal sign">
+            <rect x="0" y="128" width="320" height="22" fill="#d8cdbb"/>
+            <g stroke="#fff" stroke-width="1.5">
+              <g fill="#c8553d"><rect x="70" y="104" width="36" height="24"/><rect x="106" y="104" width="36" height="24"/><rect x="178" y="104" width="36" height="24"/><rect x="214" y="104" width="36" height="24"/></g>
+              <g fill="#2e5c8a"><rect x="142" y="104" width="36" height="24"/><rect x="88" y="80" width="36" height="24"/><rect x="196" y="80" width="36" height="24"/></g>
+              <g fill="#c8553d"><rect x="124" y="80" width="36" height="24"/><rect x="160" y="80" width="36" height="24"/><rect x="142" y="56" width="36" height="24"/></g>
+              <g fill="#2e5c8a"><rect x="106" y="56" width="36" height="24"/><rect x="178" y="56" width="36" height="24"/></g>
+            </g>
+            <line x1="160" y1="56" x2="160" y2="30" stroke="#555" stroke-width="2"/>
+            <rect x="118" y="6" width="84" height="28" rx="4" fill="#ffd23f" stroke="#333"/>
+            <text x="160" y="19" font-size="9" font-family="Arial" font-weight="700" text-anchor="middle" fill="#222">DEAL</text>
+            <text x="160" y="30" font-size="10" font-family="Arial" font-weight="800" text-anchor="middle" fill="#c00">2 for $50</text>
+          </svg>
+          <div class="post-react"><span>👍 ❤️ 14</span><span>Seen by 63</span></div>
+        </div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Promotion display, shared with the group</strong>A month-long promotion stack, posted to the in-store promotions channel so other stores could see the layout.<span class="tag">Illustration · not a real photo</span></figcaption>
+    </figure>
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: promotion planning sheet"><span class="ill">Illustrative</span>
+        <div class="sheet">
+          <div class="app-bar"><span>Promo plan · June cycle</span><em>Store, Taradale</em></div>
+          <table class="t">
+            <tr><th>Promotion</th><th>Rep visit</th><th class="n">Extra stock</th><th>Display spot</th></tr>
+            <tr><td>RTD 10pk 2 for $50</td><td>Tue 2 Jun</td><td class="n">+20 cs</td><td>Front stack</td></tr>
+            <tr><td>Bourbon $49.99</td><td>Thu 4 Jun</td><td class="n">+12 btl</td><td>Spirits end</td></tr>
+            <tr><td>Gin competition</td><td>Thu 4 Jun</td><td class="n">+6 btl</td><td>Shelf, neck tags</td></tr>
+            <tr class="hl"><td>New launch: Lime Seltzer</td><td>Mon 8 Jun</td><td class="n">+8 cs</td><td>Chiller 1, eye level</td></tr>
+          </table>
+          <div class="pad small"><b>Signage:</b> <span class="tick">✓</span> deal tickets printed &nbsp;<span class="tick">✓</span> mailer on counter &nbsp;<span class="tick">✓</span> old cycle tickets removed</div>
+        </div>
+        <div class="annot"><b>Range gap spotted:</b> no lime seltzer on the shelf. Raised it with the rep and it was ranged for the launch.</div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Planning stock with supplier reps</strong>Before each promotion cycle I agreed extra stock, rep visits and display spots so the deal wasn't let down by empty shelves.<span class="tag">Recreated plan · made-up promotions</span></figcaption>
+    </figure>
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: shelf with competition neck tags"><span class="ill">Illustrative</span>
+        <div class="sheet">
+          <svg class="illus" viewBox="0 0 320 190" role="img" aria-label="Drawing of a shelf of bottles each with a competition neck tag">
+            <rect x="0" y="0" width="320" height="190" fill="#efe9df"/>
+            <rect x="0" y="150" width="320" height="10" fill="#8a6d4b"/>
+            <g id="btl">
+              <rect x="22" y="70" width="34" height="80" rx="5" fill="#3d6b4f"/>
+              <rect x="32" y="40" width="14" height="32" fill="#3d6b4f"/>
+              <rect x="30" y="34" width="18" height="8" fill="#222"/>
+              <rect x="26" y="95" width="26" height="30" fill="#f6f1e4"/>
+              <path d="M46 52 L64 60 L64 78 L48 78 Z" fill="#ffd23f" stroke="#333" stroke-width="1"/>
+              <text x="56" y="71" font-size="7" font-family="Arial" font-weight="800" text-anchor="middle" fill="#c00">WIN</text>
+            </g>
+            <use href="#btl" x="62"/><use href="#btl" x="124"/><use href="#btl" x="186"/><use href="#btl" x="248"/>
+            <rect x="110" y="160" width="100" height="24" fill="#fff" stroke="#c00" stroke-width="2"/>
+            <text x="160" y="176" font-size="11" font-family="Arial" font-weight="800" text-anchor="middle" fill="#c00">$54.99</text>
+          </svg>
+          <div class="pad small"><b>Shelf check:</b> <span class="tick">✓</span> tag on every eligible bottle &nbsp;<span class="tick">✓</span> entry details visible &nbsp;<span class="tick">✓</span> price ticket matches POS</div>
+        </div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Supplier promotion on shelf</strong>Competition neck tags on every eligible bottle, set up alongside the supplier rep and checked again mid-cycle.<span class="tag">Illustration · not a real photo</span></figcaption>
+    </figure>
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: promotion price ticket check"><span class="ill">Illustrative</span>
+        <div class="sheet paper pad">
+          <b>PROMO PRICE CHECK: SHELF, TILL &amp; ONLINE</b> <span class="small muted">Cycle change, Mon 1 Jun</span>
+          <table class="t" style="margin-top:7px">
+            <tr><th>Product</th><th class="n">Shelf ticket</th><th class="n">POS</th><th class="n">Online</th><th>OK</th></tr>
+            <tr><td>RTD 10pk</td><td class="n">2 for $50</td><td class="n">2 for $50</td><td class="n">2 for $50</td><td class="tick">✓</td></tr>
+            <tr><td>Bourbon 700ml</td><td class="n">$49.99</td><td class="n">$49.99</td><td class="n">$49.99</td><td class="tick">✓</td></tr>
+            <tr class="flag"><td>Spiced Rum 700ml</td><td class="n bad">$44.99</td><td class="n">$47.99</td><td class="n">$47.99</td><td class="tick">fixed</td></tr>
+            <tr class="flag"><td>Dry Gin 1L</td><td class="n">$59.99</td><td class="n">$59.99</td><td class="n bad">$62.99</td><td class="tick">fixed</td></tr>
+          </table>
+          <div class="small" style="margin-top:8px">Old cycle ticket left on Spiced Rum: replaced. Gin promo not showing online: price updated in the web store and re-checked.<br>Checked by: <span class="sig">P. Dadigamuwa</span></div>
+        </div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Accurate promo pricing</strong>At each promotion cycle I updated the tickets, then checked shelf, till and online prices matched, so customers paid what they were shown.<span class="tag">Recreated checklist · made-up prices</span></figcaption>
+    </figure>
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: promotion details email to supplier rep and head office"><span class="ill">Illustrative</span>
+        <div class="sheet">
+          <div class="mail-h">
+            <div><span>From</span>Pragathi D. (Store, Taradale)</div>
+            <div><span>To</span>Supplier rep (Northgate); Head Office Promotions</div>
+            <div><span>Date</span>Tue 2 Jun 2026, 16:10</div>
+          </div>
+          <div class="mail-s">June promo: RTD 10pk 2 for $50, set up and live</div>
+          <div class="mail-b">
+            <p>Hi both,</p>
+            <p>The June promotion is set up at Taradale:</p>
+            <table class="t">
+              <tr><td class="muted">Display</td><td>Front stack, built today with the rep</td></tr>
+              <tr><td class="muted">Pricing</td><td>Tickets up; POS and online checked</td></tr>
+              <tr><td class="muted">Stock</td><td>+20 cases received for the promo</td></tr>
+              <tr><td class="muted">Runs</td><td>2–30 June</td></tr>
+            </table>
+            <span class="attach" style="margin-top:7px"><i>JPG</i>June_RTD_display.jpg</span>
+            <p style="margin-top:7px">Thanks,<br>Pragathi</p>
+          </div>
+        </div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Promo details for supplier reps and head office</strong>Once a promotion was live, I sent the details so the supplier and head office knew it was set up correctly.<span class="tag">Recreated email · made-up promotion</span></figcaption>
+    </figure>
+
+  </div>
+</section>
+
+<!-- ===================== CUSTOMERS ===================== -->
+<section id="customers">
+  <p class="kicker">Big Barrel · Customer service</p>
+  <h2>Sorting things out for customers</h2>
+  <p class="intro">I handled 20+ customer contacts a shift by phone, email and in store: refunds, exchanges, click-and-collect, lost or damaged orders, loyalty sign-ups and regular trade customers. Issues went to the store manager first. When he was off shift I called couriers directly, and head office handled anything major.</p>
+  <div class="grid">
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: shift enquiry log"><span class="ill">Illustrative</span>
+        <div class="sheet">
+          <div class="app-bar"><span>Shift enquiry log</span><em>Sat, 12–8 pm</em></div>
+          <table class="t">
+            <tr><th>Time</th><th>Via</th><th>Enquiry</th><th>Outcome</th></tr>
+            <tr><td>12:20</td><td>📞</td><td>Order #10512 not arrived</td><td><span class="pill p-info">Trace raised</span></td></tr>
+            <tr><td>13:05</td><td>🏬</td><td>Exchange, wrong gin bought</td><td><span class="pill p-ok">Done</span></td></tr>
+            <tr><td>14:40</td><td>✉️</td><td>Click-and-collect pickup time</td><td><span class="pill p-ok">Replied</span></td></tr>
+            <tr><td>15:15</td><td>📞</td><td>Club order, 20 cases for Sat</td><td><span class="pill p-ok">Booked</span></td></tr>
+            <tr class="hl"><td>16:30</td><td>🏬</td><td>Unhappy: promo price at till</td><td><span class="pill p-warn">Refunded diff.</span></td></tr>
+            <tr><td>17:50</td><td>🏬</td><td>Loyalty sign-up</td><td><span class="pill p-ok">Done</span></td></tr>
+          </table>
+          <div class="pad small muted">+ 17 more contacts this shift</div>
+        </div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>A typical shift of enquiries</strong>Phone, email and in-store questions, each closed off or passed to the right person.<span class="tag">Recreated log · made-up enquiries</span></figcaption>
+    </figure>
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: lost order email to customer"><span class="ill">Illustrative</span>
+        <div class="sheet">
+          <div class="mail-h">
+            <div><span>From</span>Store, Taradale</div>
+            <div><span>To</span>J. Customer</div>
+          </div>
+          <div class="mail-s">Your order #10512: a replacement is on its way</div>
+          <div class="mail-b">
+            <p>Hi Jo,</p>
+            <p>Thanks for letting us know. The courier has confirmed your parcel was damaged in transit, so I've sent a replacement today on tracking <b>NZ 8841 2290</b>. It should arrive Tuesday.</p>
+            <p>Sorry for the hassle. Call me on the store number if anything else comes up.</p>
+            <p>Kind regards,<br>Pragathi</p>
+          </div>
+        </div>
+        <div class="annot"><b>Behind the scenes:</b> raised a tracing case, got the damage confirmed, arranged the re-send.</div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Lost and damaged orders</strong>I raised courier tracing cases, then arranged a re-send or refund and kept the customer updated.<span class="tag">Recreated email · made-up customer</span></figcaption>
+    </figure>
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: trade customer bulk order"><span class="ill">Illustrative</span>
+        <div class="sheet">
+          <div class="mail-h">
+            <div><span>From</span>Store, Taradale</div>
+            <div><span>To</span>Riverside Sports Club (example)</div>
+          </div>
+          <div class="mail-s">RE: Prize-giving order, Sat 20 June</div>
+          <div class="mail-b">
+            <p>Hi Mike,</p>
+            <p>All confirmed for Saturday pickup:</p>
+            <table class="t">
+              <tr><th>Product</th><th class="n">Qty</th></tr>
+              <tr><td>Lager 24pk</td><td class="n">12 cs</td></tr>
+              <tr><td>RTD 10pk (2 for $50)</td><td class="n">6 cs</td></tr>
+              <tr><td>Sauv Blanc 750ml</td><td class="n">2 cs</td></tr>
+            </table>
+            <p style="margin-top:7px">I've put stock aside so it won't sell out. Cheers, Pragathi</p>
+          </div>
+        </div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Regular trade and bulk-order customers</strong>Clubs and regulars ordered ahead. I confirmed quantities, held the stock and had it ready on the day.<span class="tag">Recreated email · fictional club</span></figcaption>
+    </figure>
+
+  </div>
+</section>
+
+<!-- ===================== ORDERS ===================== -->
+<section id="orders">
+  <p class="kicker">Big Barrel · Orders &amp; couriers</p>
+  <h2>Following orders until they land</h2>
+  <p class="intro">I followed online orders from the web store (nopCommerce) through to the courier, and tracked supplier shipments coming in. Knowing what was dispatched, delayed or still on its way meant I could deal with problems before a customer had to chase us.</p>
+  <div class="grid two">
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: online orders and courier tracking"><span class="ill">Illustrative</span>
+        <div class="sheet">
+          <div class="app-bar"><span>Web store admin · Orders</span><em>Today</em></div>
+          <table class="t">
+            <tr><th>Order</th><th>Items</th><th>Status</th></tr>
+            <tr><td>#10478</td><td class="n">3</td><td><span class="pill p-ok">Delivered</span></td></tr>
+            <tr><td>#10481</td><td class="n">1</td><td><span class="pill p-info">In transit</span></td></tr>
+            <tr class="hl"><td>#10482</td><td class="n">2</td><td><span class="pill p-warn">Delayed at depot</span></td></tr>
+            <tr><td>#10485</td><td class="n">4</td><td><span class="pill p-info">Dispatched</span></td></tr>
+            <tr><td>#10486</td><td class="n">1</td><td><span class="pill p-grey">Packed</span></td></tr>
+          </table>
+          <div class="pad small" style="border-top:1px solid #eceff1">
+            <b>Courier tracking: #10482</b><br>
+            Picked up 11 May, 15:20 → Napier depot 11 May, 18:05 → <span class="bad">Held, address query</span>
+          </div>
+        </div>
+        <div class="annot"><b>My action:</b> called the courier, confirmed the unit number with the customer, delivery rebooked for next day.</div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Online orders and courier tracking</strong>I checked each order in the web store against courier tracking to see what had been picked, dispatched or held up, and followed up anything stuck.<span class="tag">Recreated screen · made-up orders</span></figcaption>
+    </figure>
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: supplier dispatch notice"><span class="ill">Illustrative</span>
+        <div class="sheet">
+          <div class="mail-h">
+            <div><span>From</span>orders@northgate.example</div>
+            <div><span>To</span>Store, Taradale</div>
+          </div>
+          <div class="mail-s">Your order SO-77120 has shipped</div>
+          <div class="mail-b">
+            <table class="t">
+              <tr><td class="muted">Carrier</td><td>Freight partner (example)</td></tr>
+              <tr><td class="muted">Con note</td><td>FX 5530 2871</td></tr>
+              <tr><td class="muted">Cartons</td><td>18</td></tr>
+              <tr><td class="muted">ETA</td><td><b>Thu 14 May</b></td></tr>
+            </table>
+            <p style="margin-top:7px"><span class="attach"><i>PDF</i>Invoice_448260.pdf</span></p>
+          </div>
+        </div>
+        <div class="annot"><b>My note:</b> ETA Thu. Space cleared in stockroom; invoice printed for line check on arrival.</div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Supplier dispatch notices</strong>I tracked incoming supplier orders so I knew when stock would arrive and had the invoice ready to check against it.<span class="tag">Recreated email · fictional supplier</span></figcaption>
+    </figure>
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: public holiday delivery changes"><span class="ill">Illustrative</span>
+        <div class="sheet">
+          <div class="mail-h">
+            <div><span>From</span>Customer Service, Northgate (example)</div>
+            <div><span>To</span>All retail customers</div>
+          </div>
+          <div class="mail-s">King's Birthday weekend: delivery changes</div>
+          <div class="mail-b">
+            <table class="t">
+              <tr><th>Usual delivery</th><th>Order by</th><th>New delivery</th></tr>
+              <tr><td>Mon 1 Jun</td><td class="bad">Wed 27 May</td><td>Fri 29 May</td></tr>
+              <tr><td>Tue 2 Jun</td><td>Fri 29 May</td><td>Wed 3 Jun</td></tr>
+            </table>
+          </div>
+        </div>
+        <div class="annot"><b>My action:</b> brought our order forward to Wed so chillers and RTD stack stayed full over the long weekend.</div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Planning around delivery changes</strong>Public-holiday notices from suppliers meant ordering earlier, so the shelves didn't run empty over long weekends.<span class="tag">Recreated notice</span></figcaption>
+    </figure>
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: shipping note ordered versus shipped"><span class="ill">Illustrative</span>
+        <div class="sheet paper pad">
+          <b>SHIPPING NOTE</b> <span class="small muted">SN-40917 · Southfield Wines (example)</span>
+          <table class="t" style="margin-top:7px">
+            <tr><th>Item</th><th class="n">Ordered</th><th class="n">Shipped</th><th class="n">B/O</th></tr>
+            <tr><td>Pinot Noir 750ml</td><td class="n">12</td><td class="n">12</td><td class="n">0</td></tr>
+            <tr><td>Rosé 750ml</td><td class="n">12</td><td class="n">12</td><td class="n">0</td></tr>
+            <tr class="hl"><td>Méthode 750ml</td><td class="n">6</td><td class="n">4</td><td class="n bad">2</td></tr>
+            <tr><td>Chardonnay 750ml</td><td class="n">12</td><td class="n">12</td><td class="n">0</td></tr>
+          </table>
+        </div>
+        <div class="annot"><b>Spotted before arrival:</b> 2 on back-order. Expect 4 only, so the invoice check matches, and hold the promo sign until the rest lands.</div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Ordered vs shipped</strong>Shipping notes show what was ordered against what was sent, so back-orders are spotted before the goods arrive.<span class="tag">Recreated document · fictional supplier</span></figcaption>
+    </figure>
+
+  </div>
+</section>
+
+<!-- ===================== INVOICES ===================== -->
+<section id="invoices">
+  <p class="kicker">Big Barrel · Invoices &amp; deliveries</p>
+  <h2>Only paying for what actually arrived</h2>
+  <p class="intro">Every delivery was checked against its invoice or packing slip before the paperwork went to our admin team for payment. If something didn't match, I emailed the warehouse straight away so the invoice could be fixed before it was posted.</p>
+  <ol class="steps"><li>Count the delivery</li><li>Match each line to the invoice</li><li>Flag any difference</li><li>Sign it as received</li><li>Scan and send to admin</li></ol>
+  <div class="grid two">
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: short delivery email"><span class="ill">Illustrative</span>
+        <div class="sheet">
+          <div class="mail-h">
+            <div><span>From</span>Pragathi D. (Store, Taradale) &lt;store.taradale@example.com&gt;</div>
+            <div><span>To</span>Warehouse Inwards &lt;inwards@example.com&gt;</div>
+            <div><span>Date</span>Tue 12 May 2026, 10:42</div>
+          </div>
+          <div class="mail-s">Delivery check: Inv 448213, one line short</div>
+          <div class="mail-b">
+            <p>Hi team,</p>
+            <p>I've checked today's delivery against invoice 448213. All lines match except this one:</p>
+            <table class="t"><tr><th>Line</th><th>Product</th><th class="n">Invoiced</th><th class="n">Received</th></tr>
+              <tr><td>22</td><td>Bourbon &amp; Cola 7% 10-pack</td><td class="n">4</td><td class="n">4</td></tr>
+              <tr class="flag"><td>23</td><td>Bourbon &amp; Cola 7% 18-pack</td><td class="n">3</td><td class="n bad">2</td></tr>
+              <tr><td>24</td><td>Vodka Lime Soda 4-pack</td><td class="n">6</td><td class="n">6</td></tr>
+            </table>
+            <p style="margin-top:7px">Could you credit the missing case or send it on the next run? The rest is good to post.</p>
+            <p>Thanks,<br>Pragathi</p>
+          </div>
+        </div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Short delivery: charged 3, received 2</strong>One line was invoiced as 3 cases but only 2 arrived. I flagged that line and confirmed everything else was good to post.<span class="tag">Recreated email · made-up invoice and products</span></figcaption>
+    </figure>
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: wrong product email"><span class="ill">Illustrative</span>
+        <div class="sheet">
+          <div class="mail-h">
+            <div><span>From</span>Pragathi D. (Store, Taradale)</div>
+            <div><span>To</span>Warehouse Inwards</div>
+            <div><span>Date</span>Fri 22 May 2026, 14:05</div>
+          </div>
+          <div class="mail-s">Inv 448391: wrong product on line 25</div>
+          <div class="mail-b">
+            <p>Hi team,</p>
+            <p>Line 25 on today's delivery doesn't match the order:</p>
+            <table class="t">
+              <tr><th></th><th>Product</th><th class="n">Qty</th></tr>
+              <tr><td class="muted">Ordered</td><td>Bourbon &amp; Cola 7% 2×12 cans</td><td class="n">2</td></tr>
+              <tr class="flag"><td class="muted">Received</td><td class="bad">Bourbon &amp; Cola 7% <u>Zero</u> 2×12 cans</td><td class="n">2</td></tr>
+            </table>
+            <p style="margin-top:7px">I've kept these cartons in the stockroom and haven't put them through. Could you either swap them on the next delivery or change the invoice to the Zero product code?</p>
+            <p>Thanks,<br>Pragathi</p>
+          </div>
+        </div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Wrong product delivered</strong>A similar-looking product arrived instead of the one ordered. I reported it so the order and invoice could be corrected before payment.<span class="tag">Recreated email · made-up invoice and products</span></figcaption>
+    </figure>
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: signed packing slip"><span class="ill">Illustrative</span>
+        <div class="sheet paper pad">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start">
+            <div><b style="font-size:14px">PACKING SLIP</b><br><span class="small">Northgate Distributors Ltd (example)</span></div>
+            <div class="small" style="text-align:right">Slip PS-20931<br>Date 12/05/2026<br>Deliver to: Store, Taradale</div>
+          </div>
+          <table class="t" style="margin-top:8px">
+            <tr><th>Code</th><th>Description</th><th class="n">Ord</th><th class="n">Ship</th><th>✓</th></tr>
+            <tr><td>RT1042</td><td>Bourbon &amp; Cola 7% 10pk</td><td class="n">4</td><td class="n">4</td><td class="tick">✓</td></tr>
+            <tr><td>RT1060</td><td>Bourbon &amp; Cola 7% 18pk</td><td class="n">3</td><td class="n">3</td><td class="tick">2 <span class="bad">✗</span></td></tr>
+            <tr><td>RT2210</td><td>Vodka Lime Soda 4pk</td><td class="n">6</td><td class="n">6</td><td class="tick">✓</td></tr>
+            <tr><td>SP0715</td><td>Spiced Rum 700ml</td><td class="n">6</td><td class="n">6</td><td class="tick">✓</td></tr>
+            <tr><td>SP0981</td><td>Dry Gin 1L</td><td class="n">3</td><td class="n">3</td><td class="tick">✓</td></tr>
+            <tr><td>WN3302</td><td>Sauv Blanc 750ml</td><td class="n">12</td><td class="n">12</td><td class="tick">✓</td></tr>
+          </table>
+          <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-top:10px">
+            <div class="small">Cartons: <span class="pen">21 / 22</span><br>Received by: <span class="sig">P. Dadigamuwa</span><br>Date: <span class="pen">12/05/26</span></div>
+            <span class="stamp">RECEIVED</span>
+          </div>
+        </div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Packing slip checked and signed</strong>I ticked off every line against the cartons on the pallet, marked any difference, then signed and dated the slip as received.<span class="tag">Recreated document · fictional supplier</span></figcaption>
+    </figure>
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: stock received email"><span class="ill">Illustrative</span>
+        <div class="sheet">
+          <div class="mail-h">
+            <div><span>From</span>Pragathi D. (Store, Taradale)</div>
+            <div><span>To</span>Warehouse Inwards; Admin (Accounts)</div>
+            <div><span>Date</span>Thu 28 May 2026, 11:18</div>
+          </div>
+          <div class="mail-s">RE: Inv 448502: stock received, OK to post</div>
+          <div class="mail-b">
+            <p>Hi team,</p>
+            <p>All 31 lines on invoice 448502 have been checked and received in full. No differences this time.</p>
+            <p>I've signed the packing slip and attached the scan for admin.</p>
+            <span class="attach"><i>PDF</i>PS-21187_signed.pdf</span>
+            <p style="margin-top:8px">Please go ahead and post the document.</p>
+            <p>Thanks,<br>Pragathi</p>
+            <div class="quote small">From: Warehouse Inwards<br>Inv 448502 is on today's run. Please confirm once checked so we can post it.</div>
+          </div>
+        </div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Closing the loop with the warehouse</strong>Once a delivery was fully checked, I confirmed it was received and sent the signed slip to admin so the document could be posted and paid.<span class="tag">Recreated email</span></figcaption>
+    </figure>
+
+  </div>
+</section>
+
+<!-- ===================== STOCK ===================== -->
+<section id="stock">
+  <p class="kicker">Big Barrel · Stock &amp; requests</p>
+  <h2>Accurate stock, quick answers for the team</h2>
+  <p class="intro">I counted stock section by section against the system, updated it the same day, used sales reports to see what was moving, and handled stock requests from other stores in the group. Stock differences got smaller over successive stocktakes.</p>
+  <div class="grid">
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: stocktake variance screen"><span class="ill">Illustrative</span>
+        <div class="sheet">
+          <div class="app-bar"><span>POS · Stocktake ST-0412</span><em>Created by P. Dadigamuwa</em></div>
+          <div class="app-sub"><span>Section: RTD chiller 2</span><span>·</span><span>Status: <b>Recount done</b></span></div>
+          <table class="t">
+            <tr><th>Product</th><th class="n">On hand</th><th class="n">Counted</th><th class="n">Var.</th></tr>
+            <tr><td>Bourbon &amp; Cola 10pk</td><td class="n">14</td><td class="n">14</td><td class="n">0</td></tr>
+            <tr class="hl"><td>Vodka Lime Soda 4pk</td><td class="n">22</td><td class="n">20</td><td class="n bad">−2</td></tr>
+            <tr><td>Gin &amp; Tonic 10pk</td><td class="n">9</td><td class="n">9</td><td class="n">0</td></tr>
+            <tr class="hl"><td>Rum &amp; Cola 18pk</td><td class="n">5</td><td class="n">6</td><td class="n good">+1</td></tr>
+            <tr><td>Whisky Dry 10pk</td><td class="n">11</td><td class="n">11</td><td class="n">0</td></tr>
+          </table>
+        </div>
+        <div class="annot"><b>Variance checks:</b> −2 found as an un-receipted transfer; +1 was a case put on the wrong shelf. Both fixed in the system same day.</div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Stocktakes</strong>I set up and ran stocktakes in the POS system, comparing counts with on-hand figures and checking every variance before updating.<span class="tag">Recreated screen · made-up counts</span></figcaption>
+    </figure>
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: product sales report"><span class="ill">Illustrative</span>
+        <div class="sheet">
+          <div class="app-bar"><span>POS · Product Sales Report</span></div>
+          <div class="pad">
+            <div class="field"><span>Date range</span><b>01/04/2026 – 30/04/2026</b></div>
+            <div class="field"><span>Supplier</span><b>Northgate Distributors</b></div>
+            <div class="field"><span>Category</span><b>RTD</b></div>
+            <div class="field"><span>Sort by</span><b>Qty sold ↓</b></div>
+            <span class="btn">Run report</span>
+          </div>
+          <table class="t">
+            <tr><th>Product</th><th class="n">Qty sold</th></tr>
+            <tr><td>Bourbon &amp; Cola 10pk</td><td class="n">86</td></tr>
+            <tr><td>Vodka Lime Soda 4pk</td><td class="n">64</td></tr>
+            <tr class="hl"><td>Whisky Dry 10pk</td><td class="n">3</td></tr>
+          </table>
+        </div>
+        <div class="annot"><b>Follow-up:</b> fast sellers raised with the rep before reordering; asked admin to cut the reorder qty on the slow seller.</div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Sales reports</strong>I ran product sales reports by date, supplier and category to find fast and slow sellers before planning reorders with supplier reps.<span class="tag">Recreated screen · made-up sales</span></figcaption>
+    </figure>
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: stock request from another store"><span class="ill">Illustrative</span>
+        <div class="sheet">
+          <div class="mail-h">
+            <div><span>From</span>Pragathi D. (Store, Taradale)</div>
+            <div><span>To</span>Store 7 Manager</div>
+          </div>
+          <div class="mail-s">RE: Stock request: 2 × Single Malt 700ml</div>
+          <div class="mail-b">
+            <p>Hi Sam,</p>
+            <p>Yes, we have 6 on hand. I've put 2 aside and set up the transfer in the system. They'll go on tomorrow morning's run.</p>
+            <p>Thanks,<br>Pragathi</p>
+            <div class="quote small"><b>From: Store 7 Manager</b><br>Hi team, we've had a customer ask for the Single Malt 700ml and we're out. Could you spare 2 bottles? Thanks, Sam</div>
+          </div>
+        </div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Requests from the wider team</strong>Other stores emailed when they ran short. Those requests needed a fast check of our stock, a transfer set up and a quick reply.<span class="tag">Recreated email · made-up names</span></figcaption>
+    </figure>
+
+  </div>
+</section>
+
+<!-- ===================== ROUTINE ===================== -->
+<section id="routine">
+  <p class="kicker">Big Barrel · Daily routine</p>
+  <h2>A duty manager's checklist, signed off every shift</h2>
+  <p class="intro">Every shift ended with a signed checklist, so the next person knew exactly where things stood: orders, deliveries, promotions, requests and the till.</p>
+  <div class="grid two">
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: daily tasks checklist"><span class="ill">Illustrative</span>
+        <div class="sheet paper pad">
+          <div style="display:flex;justify-content:space-between"><b>DAILY TASKS: DUTY MANAGER</b><span class="small">Date: <span class="pen">Wed 13/05/26</span></span></div>
+          <table class="t" style="margin-top:7px">
+            <tr><th>Task</th><th>Done</th></tr>
+            <tr><td>Emails and online orders checked (open / midday / close)</td><td class="tick">✓ ✓ ✓</td></tr>
+            <tr><td>Chillers and shelves refilled, first-in-first-out</td><td class="tick">✓</td></tr>
+            <tr><td>Promotion signage and price tickets checked</td><td class="tick">✓</td></tr>
+            <tr><td>Deliveries checked; invoices verified, scanned to admin</td><td class="tick">✓</td></tr>
+            <tr><td>Transfers / requests from other stores answered</td><td class="tick">✓</td></tr>
+            <tr><td>Till balanced, store closed and secured</td><td class="tick">✓</td></tr>
+          </table>
+          <div class="small" style="margin-top:8px">Notes: <span class="pen">Order #10482 held at depot, courier called, rebooked.</span><br>Signed: <span class="sig">P. Dadigamuwa</span></div>
+        </div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Daily tasks sheet</strong>Emails checked three times a day, stock refilled first-in-first-out, promotion signage checked, verified invoices scanned to admin, and the store closed and secured.<span class="tag">Recreated checklist</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===================== BRANDIX ===================== -->
+<section id="brandix">
+  <p class="kicker">Brandix Apparel Solutions · Product Development Merchandiser · Nov 2023 – Apr 2025</p>
+  <h2>From customer request to on-time delivery</h2>
+  <p class="intro">I was the link between global customers (including Calvin Klein / PVH and Harper Wilde), our internal teams and 10+ trim and packaging suppliers. Purchase orders for labels and hang tags were generated in our PLM system, and they couldn't go to the supplier until I had checked and approved them.</p>
+  <div class="flow">
+    <svg viewBox="0 0 980 170" role="img" aria-label="Process: customer specification, product data in PLM, purchase order generated, I check and approve, supplier artwork and samples, delivery tracked">
+      <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9aa8b0"/></marker></defs>
+      <g font-family="Segoe UI, system-ui, Arial, sans-serif" text-anchor="middle">
+        <g><rect x="4" y="30" width="140" height="96" rx="12" fill="#eef2f4"/><text x="74" y="64" font-size="13" fill="#5b6b75">STEP 1</text><text x="74" y="86" font-size="15" font-weight="600" fill="#1c2a33">Customer</text><text x="74" y="105" font-size="15" font-weight="600" fill="#1c2a33">specification</text></g>
+        <g><rect x="170" y="30" width="140" height="96" rx="12" fill="#eef2f4"/><text x="240" y="64" font-size="13" fill="#5b6b75">STEP 2</text><text x="240" y="86" font-size="15" font-weight="600" fill="#1c2a33">Style code &amp;</text><text x="240" y="105" font-size="15" font-weight="600" fill="#1c2a33">BOM in PLM</text></g>
+        <g><rect x="336" y="30" width="140" height="96" rx="12" fill="#eef2f4"/><text x="406" y="64" font-size="13" fill="#5b6b75">STEP 3</text><text x="406" y="86" font-size="15" font-weight="600" fill="#1c2a33">Purchase order</text><text x="406" y="105" font-size="15" font-weight="600" fill="#1c2a33">generated</text></g>
+        <g><rect x="502" y="22" width="150" height="112" rx="12" fill="#d9822b"/><text x="577" y="58" font-size="13" fill="#fff3e4">STEP 4 · MY CHECK</text><text x="577" y="82" font-size="15" font-weight="700" fill="#fff">Cross-check</text><text x="577" y="101" font-size="15" font-weight="700" fill="#fff">&amp; approve</text><text x="577" y="120" font-size="12" fill="#fff3e4">nothing orders without it</text></g>
+        <g><rect x="678" y="30" width="140" height="96" rx="12" fill="#eef2f4"/><text x="748" y="64" font-size="13" fill="#5b6b75">STEP 5</text><text x="748" y="86" font-size="15" font-weight="600" fill="#1c2a33">Supplier artwork</text><text x="748" y="105" font-size="15" font-weight="600" fill="#1c2a33">&amp; samples</text></g>
+        <g><rect x="844" y="30" width="132" height="96" rx="12" fill="#e3f1ea"/><text x="910" y="64" font-size="13" fill="#2f7d5b">STEP 6</text><text x="910" y="86" font-size="15" font-weight="600" fill="#1c2a33">Delivery</text><text x="910" y="105" font-size="15" font-weight="600" fill="#1c2a33">tracked</text></g>
+        <g stroke="#9aa8b0" stroke-width="2" marker-end="url(#ar)"><line x1="146" y1="78" x2="166" y2="78"/><line x1="312" y1="78" x2="332" y2="78"/><line x1="478" y1="78" x2="498" y2="78"/><line x1="654" y1="78" x2="674" y2="78"/><line x1="820" y1="78" x2="840" y2="78"/></g>
+        <text x="490" y="162" font-size="13" fill="#5b6b75">Checks at step 4–5: quantities, sizes, fibre content, care instructions, artwork dimensions and label requirements</text>
+      </g>
+    </svg>
+  </div>
+  <div class="facts">
+    <div class="fact"><b>30+</b>apparel styles followed from first sample to final delivery</div>
+    <div class="fact"><b>10,000+</b>pieces in each style's bulk order</div>
+    <div class="fact"><b>50+</b>purchase orders checked and approved each week</div>
+    <div class="fact"><b>2–3</b>supplier quotes compared per label against target cost</div>
+  </div>
+  <div class="grid two">
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: PO cross-check before approval"><span class="ill">Illustrative</span>
+        <div class="sheet">
+          <div class="app-bar"><span>PLM · Trim PO TPO-24-1187</span><em>Pending my approval</em></div>
+          <div class="app-sub"><span>Style BX-24117 Bralette</span><span>·</span><span>Customer A (US intimates)</span><span>·</span><span>Supplier: Label Co. A</span></div>
+          <table class="t">
+            <tr><th>Check</th><th>Customer spec / BOM</th><th>On PO / artwork</th><th></th></tr>
+            <tr><td>Quantity</td><td>12,400 + 3% allowance</td><td>12,772</td><td class="good">✓</td></tr>
+            <tr><td>Sizes</td><td>XS–XL</td><td>XS–XL</td><td class="good">✓</td></tr>
+            <tr class="flag"><td>Fibre content</td><td>82% nylon, 18% elastane</td><td class="bad">80% nylon, 20% elastane</td><td class="bad">✗</td></tr>
+            <tr><td>Care symbols</td><td>Hand wash, no tumble</td><td>Hand wash, no tumble</td><td class="good">✓</td></tr>
+            <tr><td>Artwork size</td><td>30 × 60 mm</td><td>30 × 60 mm</td><td class="good">✓</td></tr>
+          </table>
+          <div class="pad small"><span class="pill p-warn">On hold</span> → supplier corrected artwork → <span class="pill p-ok">Approved 14 Mar</span></div>
+        </div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Cross-checking a PO before approval</strong>Each system-generated trim PO was checked line by line against the customer spec and BOM. A mismatch, like wrong fibre content on a care label, meant holding the PO until the artwork was fixed.<span class="tag">Recreated screen · made-up style, customer and supplier</span></figcaption>
+    </figure>
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: open order tracker"><span class="ill">Illustrative</span>
+        <div class="sheet xl">
+          <div class="app-bar" style="background:#217346"><span>Open_trim_orders.xlsx</span><em>Brandix (recreated)</em></div>
+          <table class="t">
+            <tr><th>Trim</th><th>Supplier</th><th>Due in-house</th><th>Status</th></tr>
+            <tr><td>Care labels</td><td>Label Co. A</td><td>18 Mar</td><td><span class="pill p-ok">Received</span></td></tr>
+            <tr><td>Hang tags</td><td>Print Co. B</td><td>20 Mar</td><td><span class="pill p-info">Shipped</span></td></tr>
+            <tr class="hl"><td>Pad print</td><td>Print Co. C</td><td>21 Mar</td><td><span class="pill p-bad">Late, chased</span></td></tr>
+            <tr><td>Polybags</td><td>Pack Co. D</td><td>25 Mar</td><td><span class="pill p-grey">In production</span></td></tr>
+            <tr><td>Gift boxes</td><td>Pack Co. E</td><td>28 Mar</td><td><span class="pill p-grey">Artwork approved</span></td></tr>
+          </table>
+        </div>
+        <div class="annot"><b>Chased:</b> pad print supplier confirmed a new date of 23 Mar, still ahead of the cut date. Merchant and planning updated.</div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Open-order tracker</strong>I kept a tracker of every trim and packaging order against its due date, chased late suppliers, and kept merchants and planning updated so production wasn't held up.<span class="tag">Recreated spreadsheet · made-up suppliers</span></figcaption>
+    </figure>
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: brand customer portal sample submission"><span class="ill">Illustrative</span>
+        <div class="sheet">
+          <div class="app-bar"><span>Brand customer portal · Development</span><em>Season SS25</em></div>
+          <div class="app-sub"><span>Style BX-24117</span><span>·</span><span>Bralette</span><span>·</span><span>Vendor: Brandix (recreated)</span></div>
+          <table class="t">
+            <tr><th>Item</th><th>Uploaded</th><th>Status</th></tr>
+            <tr><td>Tech pack v3 acknowledged</td><td>02 Feb</td><td><span class="pill p-ok">Complete</span></td></tr>
+            <tr><td>Care label artwork</td><td>11 Mar</td><td><span class="pill p-ok">Approved</span></td></tr>
+            <tr class="hl"><td>Hang tag artwork</td><td>12 Mar</td><td><span class="pill p-warn">Comments: move barcode</span></td></tr>
+            <tr><td>Fit sample (AWB attached)</td><td>15 Mar</td><td><span class="pill p-info">In transit</span></td></tr>
+          </table>
+        </div>
+        <div class="annot"><b>My action:</b> got the hang tag corrected by the supplier and re-uploaded the same day.</div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Working in customer portals</strong>I kept style details up to date and submitted artwork on the brand customers' portals, then followed up any comments until each item was approved.<span class="tag">Recreated screen · not the real portal</span></figcaption>
+    </figure>
+
+    <figure class="card" id="export">
+      <button class="mock" aria-label="Enlarge: export sample air waybill and shipment log"><span class="ill">Illustrative</span>
+        <div class="sheet paper pad">
+          <b>AIR WAYBILL: EXPRESS SAMPLE</b> <span class="small muted">Recreated · courier: DHL Express</span>
+          <table class="t" style="margin-top:7px">
+            <tr><td class="muted">Waybill no.</td><td>00 0000 0000 (example)</td></tr>
+            <tr><td class="muted">To</td><td>Customer A, Product Development (USA)</td></tr>
+            <tr><td class="muted">Pieces / weight</td><td>1 carton · 0.8 kg</td></tr>
+            <tr><td class="muted">Description</td><td class="pen">3 pcs women's knitted bralette samples, nylon/elastane, for approval</td></tr>
+          </table>
+          <table class="t" style="margin-top:8px">
+            <tr><th>Season log</th><th>Sent</th><th>Status</th></tr>
+            <tr><td>BX-24117 fit sample</td><td>15 Mar</td><td><span class="pill p-ok">Delivered 18 Mar</span></td></tr>
+            <tr><td>BX-24121 size set</td><td>22 Mar</td><td><span class="pill p-info">In transit</span></td></tr>
+          </table>
+        </div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Export sample administration</strong>I sent 5–10 sample shipments a season by DHL, filled in the air waybill and goods description myself, and tracked each one until the customer had it. For bulk orders, I followed up ETDs with freight forwarders and the shipping team.<span class="tag">Recreated document · made-up waybill and customer</span></figcaption>
+    </figure>
+
+  </div>
+  <p class="note">The real documents behind this work (customer tech packs, PLM screens and label artwork) belong to the customer and Brandix and are confidential. The examples above are recreated with made-up styles, suppliers and figures to show how I worked. I'm happy to walk through the real process in an interview.</p>
+</section>
+
+<!-- ===================== OFFICE ADMIN ===================== -->
+<section id="admin">
+  <p class="kicker">Building Services Consultants &amp; Contractors · Junior Executive · Jan 2019 – Dec 2021</p>
+  <h2>Office administration at an HVAC consultancy</h2>
+  <p class="intro">My first role was supporting 50+ clients at an HVAC consultancy in Sri Lanka. I prepared quotes and invoices, chased parts orders, kept daily cash-flow records in Excel, matched invoices to purchase orders for payment, and handled petty cash and month-end tasks. When COVID-19 restrictions hit, I set up shared files and remote tools so a reduced team could keep working.</p>
+  <div class="grid">
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: quote and invoice register"><span class="ill">Illustrative</span>
+        <div class="sheet xl">
+          <div class="app-bar" style="background:#217346"><span>Quote_Invoice_Register.xlsx</span><em>2021</em></div>
+          <table class="t">
+            <tr><th>Quote</th><th>Client</th><th>Job</th><th>Status</th></tr>
+            <tr><td>Q-0412</td><td>Client A</td><td>AC service, 6 units</td><td><span class="pill p-ok">Paid</span></td></tr>
+            <tr><td>Q-0415</td><td>Client B</td><td>Chiller repair</td><td><span class="pill p-info">Invoiced</span></td></tr>
+            <tr class="hl"><td>Q-0418</td><td>Client C</td><td>New ducting</td><td><span class="pill p-warn">Follow up</span></td></tr>
+            <tr><td>Q-0421</td><td>Client D</td><td>Split units ×4</td><td><span class="pill p-grey">Sent</span></td></tr>
+          </table>
+        </div>
+        <div class="annot"><b>Follow-up:</b> called Client C a week after sending the quote to answer questions and confirm next steps.</div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Quotes and invoices</strong>I prepared quotes with equipment and parts details, tracked each one through to invoice and payment, and followed up with clients.<span class="tag">Recreated spreadsheet · made-up clients</span></figcaption>
+    </figure>
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: invoice to purchase order matching"><span class="ill">Illustrative</span>
+        <div class="sheet paper pad">
+          <b>INVOICE CHECK FOR PAYMENT</b>
+          <table class="t" style="margin-top:7px">
+            <tr><th>Check</th><th>PO 2291</th><th>Delivery</th><th>Invoice</th><th></th></tr>
+            <tr><td>Item</td><td>Copper pipe ½"</td><td>Copper pipe ½"</td><td>Copper pipe ½"</td><td class="tick">✓</td></tr>
+            <tr><td>Qty</td><td>40 m</td><td>40 m</td><td>40 m</td><td class="tick">✓</td></tr>
+            <tr class="flag"><td>Price</td><td>LKR 850 / m</td><td>–</td><td class="bad">LKR 880 / m</td><td class="bad">✗</td></tr>
+          </table>
+          <div class="small" style="margin-top:8px">Price differs from PO: queried with the supplier and held until corrected, then passed for payment.<br>Checked: <span class="sig">P. Dadigamuwa</span></div>
+        </div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Matching invoices to POs</strong>Before anything was paid, I checked the purchase order, the delivery and the invoice agreed, and queried any difference.<span class="tag">Recreated document · made-up supplier and prices</span></figcaption>
+    </figure>
+
+    <figure class="card">
+      <button class="mock" aria-label="Enlarge: daily cash flow and petty cash record"><span class="ill">Illustrative</span>
+        <div class="sheet xl">
+          <div class="app-bar" style="background:#217346"><span>Daily_Cashflow.xlsx</span><em>Petty cash tab</em></div>
+          <table class="t">
+            <tr><th>Date</th><th>Item</th><th class="n">In</th><th class="n">Out</th><th class="n">Balance</th></tr>
+            <tr><td>03/05</td><td>Float top-up</td><td class="n">20,000</td><td class="n"></td><td class="n">20,000</td></tr>
+            <tr><td>04/05</td><td>Courier, site docs</td><td class="n"></td><td class="n">1,250</td><td class="n">18,750</td></tr>
+            <tr><td>05/05</td><td>Office stationery</td><td class="n"></td><td class="n">3,400</td><td class="n">15,350</td></tr>
+            <tr><td>06/05</td><td>Technician travel claim</td><td class="n"></td><td class="n">2,100</td><td class="n">13,250</td></tr>
+          </table>
+          <div class="pad small"><b>Cash counted:</b> 13,250 <span class="tick">✓</span> · receipts attached for every line</div>
+        </div>
+        <span class="zoom">Click to enlarge ⤢</span>
+      </button>
+      <figcaption><strong>Cash-flow and petty cash records</strong>I recorded every transaction in Excel, kept receipts for expense claims, and balanced the cash for month-end.<span class="tag">Recreated spreadsheet · made-up amounts (LKR)</span></figcaption>
+    </figure>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Every example on this page is an illustrative recreation of tasks I did at Big Barrel, Taradale (Napier), in 2026, at Brandix in 2023–2025 and at Building Services Consultants &amp; Contractors in 2019–2021. The forecast model is my own self-initiated project. Supplier names, customers, products, order and invoice numbers, prices and people are made up, and no real company documents or photos are shown.</p>
+    <p>Education: Master of Digital Business (EIT, New Zealand, 2026) · Bachelor of Management (Honours) in Retail Marketing and Branding, First Class (CINEC, Sri Lanka). Unrestricted NZ work rights, available immediately.</p>
+    <p>Pragathi Dadigamuwa · Auckland, New Zealand · <a href="mailto:pragathidadigamuwa15@gmail.com">pragathidadigamuwa15@gmail.com</a></p>
+  </div>
+</footer>
+
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged example">
+  <button class="close" aria-label="Close">×</button>
+  <div class="lb-body"></div>
+  <p class="cap"></p>
+</div>
+
+<script>
+  (function(){
+    var lb = document.getElementById('lightbox'), body = lb.querySelector('.lb-body'), cap = lb.querySelector('.cap');
+    document.querySelectorAll('.mock').forEach(function(b){
+      b.addEventListener('click', function(){
+        body.innerHTML = b.innerHTML;
+        var s = b.parentNode.querySelector('figcaption strong');
+        cap.textContent = s ? s.textContent + ' (illustrative example)' : '';
+        lb.classList.add('open');
+        lb.querySelector('.close').focus();
+      });
+    });
+    function close(){ lb.classList.remove('open'); body.innerHTML=''; }
+    lb.addEventListener('click', function(e){ if(e.target === lb || e.target.classList.contains('close')) close(); });
+    document.addEventListener('keydown', function(e){ if(e.key === 'Escape') close(); });
+  })();
+</script>
+</body>
+</html>
